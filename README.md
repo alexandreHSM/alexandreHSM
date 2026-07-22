@@ -6,7 +6,7 @@ Sou um amante da tecnologia, cursando sistemas de informação atualmente no 6º
 
 ## 🛠️ Tecnologias e Ferramentas
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github,vscode, react.js, figma, c#, tailwind.css, node,js)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,c#,tailwind.css)
 
 
 ## 🌐 Onde me encontrar
